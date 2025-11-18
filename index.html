@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Grid</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f5f5f5;
+            font-family: Arial, sans-serif;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 190px);
+            grid-template-rows: repeat(3, 100px);
+            gap: 0;
+        }
+
+        .grid-item {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 48px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .box1 { background-color: #00d4ff; }
+        .box2 { background-color: #ff4500; }
+        .box3 { background-color: #4169e1; }
+        .box4 { background-color: #ffd700; }
+        .box5 { background-color: #a020f0; }
+        .box6 { background-color: #32cd32; }
+        .box7 { background-color: #ff7f50; }
+        .box8 { background-color: #48d1cc; }
+        .box9 { background-color: #8b0000; }
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <div class="grid-item box2">2.</div>
+        <div class="grid-item box3">3.</div>
+        <div class="grid-item box4">4.</div>
+        <div class="grid-item box5">5.</div>
+        <div class="grid-item box6">6.</div>
+        <div class="grid-item box1">1.</div>
+        <div class="grid-item box7">7.</div>
+        <div class="grid-item box8">8.</div>
+        <div class="grid-item box9">9.</div>
+    </div>
+</body>
+</html>
